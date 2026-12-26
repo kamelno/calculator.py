@@ -1,60 +1,19 @@
-# Calculator App
+# Calculator — Python OOP Exercise
 
-A simple Python calculator application using Object-Oriented Programming (OOP).
+A proposed beginner exercise for practicing functions or classes, numeric input, and arithmetic validation.
 
-## Features
+> **Implementation status:** the tracked `calculator.py` file is empty. No calculator operations, input loop, division handling, or tests are implemented. This repository is not currently runnable.
 
-- ✓ Addition, subtraction, multiplication, and division
-- ✓ Error handling for invalid inputs
-- ✓ Interactive menu-driven interface
-- ✓ Clean and readable code
+## Intended learning goals
 
-## Requirements
+- Implement addition, subtraction, multiplication, and division.
+- Validate numeric input and handle division by zero.
+- Add unit tests for normal and invalid operations.
 
-- Python 3.8+
+## Run and test
 
-## Installation
+There is currently no implementation to run and no test suite.
 
-```bash
-# Clone the repository
-git clone https://github.com/YOUR_USERNAME/calculator-app.git
-cd calculator-app
+## Suggested next steps
 
-# Run the program
-python calculator.py
-```
-
-## Usage
-
-```bash
-python calculator.py
-```
-
-Follow the prompts to enter two numbers and select an operation.
-
-## Project Structure
-
-```
-calculator-app/
-├── calculator.py
-├── README.md
-└── .gitignore
-```
-
-## Example
-
-```
-First number: 10
-Operation (+, -, *, /): +
-Second number: 5
-
-Result: 15.0
-```
-
-## License
-
-MIT License
-
-## Author
-
-Your Name
+Add a small calculator implementation, test each operation and error condition, and document the supported input format. Keep the project focused on Python fundamentals; it does not need external dependencies or an elaborate architecture.
